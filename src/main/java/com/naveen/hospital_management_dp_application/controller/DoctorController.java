@@ -10,7 +10,7 @@ import java.util.List;
 @RequestMapping("/api/doctor")
 public class DoctorController {
 
-    private DoctorService doctorService;
+    final private DoctorService doctorService;
 
     DoctorController(DoctorService doctorService){
         this.doctorService=doctorService;

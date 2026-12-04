@@ -9,7 +9,7 @@ public class HospitalManagementDpApplication {
 
 	public static void main(String[] args) {
 
-		ApplicationContext context =SpringApplication.run(HospitalManagementDpApplication.class, args);
+		SpringApplication.run(HospitalManagementDpApplication.class, args);
 	}
 
 }

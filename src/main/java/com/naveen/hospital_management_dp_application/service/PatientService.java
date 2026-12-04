@@ -9,7 +9,7 @@ import java.util.List;
 
 @Service
 public class PatientService {
-    private PatientRepository patientRepository;
+    final private PatientRepository patientRepository;
 
     PatientService(PatientRepository patientRepository){
         this.patientRepository=patientRepository;
